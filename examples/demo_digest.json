@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "title": "星尘实验室公布轻量级端侧推理模型基准测试",
+      "tag": "人工智能",
+      "summary": "星尘实验室发布面向移动端设备的轻量推理模型，在本地文本摘要与代码补全基准上内存占用降低约三成。",
+      "url": "https://example.com/news/stardust-edge-model"
+    },
+    {
+      "title": "青禾智能开源多模态文档解析评测集",
+      "tag": "AI",
+      "summary": "青禾智能公开涵盖表格、公式与双栏排版的文档解析评测集，供开发者离线验证结构化提取准确率。",
+      "url": "https://example.com/news/qinghe-doc-benchmark"
+    },
+    {
+      "title": "北辰微电子推出低功耗固态传感模组并启动样品测试",
+      "tag": "科技",
+      "summary": "北辰微电子宣布其新一代低功耗固态传感模组已完成第一阶段实验室可靠性验证并进入小批量样品测试阶段。该模组采用自研封装工艺与温漂补偿算法，官方表示在工业巡检、冷链仓储监控与智能楼宇环境采集等场景下，待机电流相比上一代方案下降超过四成，同时支持标准串行接口快速集成，预计明年第二季度向合作硬件厂商提供完整开发套件与参考设计文档。",
+      "url": "https://example.com/news/beichen-sensor-module"
+    },
+    {
+      "title": "云帆协作上线离线优先的团队知识库同步方案",
+      "tag": "互联网",
+      "summary": "云帆协作推出支持本地增量缓存与冲突合并的文档同步引擎，弱网环境下仍可保持编辑与检索流畅。",
+      "url": "https://example.com/news/yunfan-sync-launch?utm_source=newsletter&utm_medium=email"
+    },
+    {
+      "title": "四季度企业云服务采购结构向成本治理倾斜",
+      "tag": "财经",
+      "summary": "行业调研显示，多家制造与零售企业在年度预算复盘中优先增加资源利用率审计与账单优化工具投入。",
+      "url": "https://example.com/news/yunfan-sync-launch?utm_source=rss&utm_campaign=daily"
+    },
+    {
+      "title": "独立游戏展公布冬季试玩节参展作品名单",
+      "tag": "游戏",
+      "summary": "本届冬季试玩节收录四十余款解谜、策略与像素风独立作品，玩家可在活动期间免费体验试玩版本。",
+      "url": "http://example.com/news/winter-indie-showcase"
+    },
+    {
+      "title": "多座城市图书馆延长夜间自习区开放时间",
+      "tag": "社会",
+      "summary": "为满足市民冬季晚间阅读与备考需求，多家公共图书馆试点将自习区域闭馆时间顺延至晚间十点。",
+      "url": "https://example.com/news/library-night-hours"
+    },
+    {
+      "title": "开源社区发布命令行工具无障碍终端输出指南",
+      "tag": "科技",
+      "summary": "指南整理了高对比度配色、纯文本降级与屏幕阅读器兼容建议，帮助命令行项目提升可读性。",
+      "url": "https://example.com/news/cli-accessibility-guide"
+    }
+  ]
+}

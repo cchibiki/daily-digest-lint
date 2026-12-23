@@ -1,0 +1,6 @@
+{
+  "allowed_tags": ["AI", "科技", "互联网", "财经", "游戏", "社会"],
+  "min_items": 15,
+  "max_items": 20,
+  "max_summary_chars": 150
+}
